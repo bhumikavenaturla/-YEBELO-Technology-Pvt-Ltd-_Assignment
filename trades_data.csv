@@ -1,0 +1,6 @@
+block_time,transaction_signature,block_num,program_id,trade_type,wallet_address,token_address,is_buy,amount_in_sol,amount_in_token,change_in_sol,change_in_tokens,price_in_sol,virtual_sol_reserves,virtual_token_reserves,real_sol_reserves,real_token_reserves,fee_recipient,fee_basis_points,fee_amount,creator_address,creator_fee_basis_points,creator_fee_amount,ingested_at
+2021-01-01T00:00:00Z,tx1,1,prog,swap,wallet1,tokenA,true,1.0,100,0.0,0.0,0.01,1000,100000,990,99900,feeaddr,30,0.0003,creator,50,0.0005,2021-01-01T00:00:01Z
+2021-01-01T00:01:00Z,tx2,2,prog,swap,wallet2,tokenA,false,0.5,50,0.0,0.0,0.01,1001,100050,989,99850,feeaddr,30,0.00015,creator,50,0.00025,2021-01-01T00:01:01Z
+2021-01-01T00:02:00Z,tx3,3,prog,swap,wallet3,tokenB,true,2.0,200,0.0,0.0,0.01,2000,200000,1980,199800,feeaddr,30,0.0006,creator,50,0.001,2021-01-01T00:02:01Z
+2021-01-01T00:03:00Z,tx4,4,prog,swap,wallet4,tokenA,true,1.5,150,0.0,0.0,0.01,1002,100150,988,99700,feeaddr,30,0.00045,creator,50,0.00075,2021-01-01T00:03:01Z
+2021-01-01T00:04:00Z,tx5,5,prog,swap,wallet5,tokenC,false,0.3,30,0.0,0.0,0.01,300,30000,297,29970,feeaddr,30,0.00009,creator,50,0.00015,2021-01-01T00:04:01Z

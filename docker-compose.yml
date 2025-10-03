@@ -1,0 +1,29 @@
+version: '3.8'
+services:
+  redpanda:
+    image: vectorized/redpanda:latest
+    container_name: redpanda
+    command: >
+      redpanda start --overprovisioned --smp 1 --memory 1G --reserve-memory 0M
+      --node-id 0 --check=false
+    ports:
+      - "9092:9092"
+      - "9644:9644" # Admin API
+    volumes:
+      - redpanda-data:/var/lib/redpanda
+    healthcheck:
+      test: ["CMD", "bash", "-c", "rpk cluster info --brokers 127.0.0.1:9092 || exit 1"]
+    environment:
+      - REDPANDA_AUTO_CREATE_TOPICS=false
+
+  redpanda-console:
+    image: vectorized/console:latest
+    ports:
+      - "8080:8080"
+    environment:
+      - "REDPANDA_BROKERS=redpanda:9092"
+    depends_on:
+      - redpanda
+
+volumes:
+  redpanda-data:
